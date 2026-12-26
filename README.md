@@ -1,21 +1,23 @@
 # IT Helpdesk Ticket System
 
-Create a record, update its status, view dashboard counts, and delete it. SQLite stores records locally. Single-user demo; no authentication or deployment configuration.
+🚀 **Live Demo:** https://it-helpdesk-ticket-system-x043.onrender.com
 
-## Windows setup
+A simple Flask and SQLite portfolio demo for creating helpdesk tickets, assigning an owner, setting priority, updating status, viewing status counts, and deleting tickets.
+
+## Run locally
 
 ```powershell
 py -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe app.py
-```
-Open http://127.0.0.1:5000 in your browser. Stop with Ctrl+C.
-
-## Tests
-```powershell
-.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.venv\Scripts\python.exe -m pytest
+.venv\\Scripts\\python.exe -m pip install -r requirements.txt
+.venv\\Scripts\\python.exe app.py
 ```
 
-## Portfolio
-Explain the routes, data flow and limitations. Customize and test before publishing. This is a local learning project, not production software.
+Open `http://127.0.0.1:5000`.
+
+## Features
+- Create tickets with issue, assignee and priority.
+- Track Open, In progress and Resolved statuses.
+- View ticket counts and delete demo records.
+
+## Demo limitations and privacy
+This is a public, unauthenticated learning demo. Do not enter real names, customer information, passwords, confidential issues or other personal data. SQLite storage on the free hosted service is temporary and may be reset when the service restarts or redeploys. It is not production-ready.
